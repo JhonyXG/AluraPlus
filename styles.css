@@ -140,3 +140,67 @@ body {
     background-color: var(--botao-azul-efeito);
     color: #00030C;
 }
+
+@media (max-width: 900px) {
+    .container {
+        height: auto;
+        grid-template-columns: 1fr;
+    }
+
+    .principal {
+        background-image: linear-gradient(rgba(0, 3, 12, 0.65), rgba(0, 3, 12, 0.65)), url("img/Background.png");
+        background-size: cover;
+        background-position: center top;
+        padding: 4em 0;
+    }
+
+    .container__caixa {
+        margin: 0 1.5em;
+    }
+
+    .container__imagem {
+        max-width: 100%;
+    }
+
+    .secundario {
+        margin: 2em 1.5em;
+        justify-items: center;
+    }
+
+    .secundario__imagem {
+        width: 100%;
+        max-width: 480px;
+    }
+
+    .container__descricao {
+        padding: 1.5em 0;
+    }
+
+    .descricao__titulo,
+    .dispositivos__titulo {
+        font-size: 32px;
+    }
+
+    .dispositivos {
+        margin: 0 1.5em;
+    }
+
+    .dispositivos__lista {
+        flex-wrap: wrap;
+        gap: 2em;
+        margin: 3em 0;
+    }
+
+    .rodape {
+        margin: 3em 1.5em;
+    }
+
+    .rodape__lista {
+        flex-wrap: wrap;
+        gap: 0.75em 1em;
+    }
+
+    .lista__link a {
+        margin-left: 0;
+    }
+}
